@@ -1,1 +1,1 @@
-# FastAPI-Basics
+**This project is a modular FastAPI template designed to demonstrate the core principles of building RESTful APIs. It utilizes APIRouter to organize endpoints logically—separating resource-specific logic like /notes from utility endpoints like /health. By leveraging Pydantic for data validation and implementing standard HTTP methods (GET, POST), the application ensures robust data handling and intuitive resource management. It serves as a practical, lightweight foundation for developing scalable, type-safe, and asynchronous web services.**
